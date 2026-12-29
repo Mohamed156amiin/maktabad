@@ -119,6 +119,7 @@ input[type=date].in{padding:0 8px;font-size:15px}@media(max-width:340px){header 
 button.k.i{width:100%}
 @media(max-width:340px){.plz .rw button{width:46px}.plz .bt3 button{font-size:13px}.rh button{width:34px!important}}
 @media(min-width:900px) and (min-height:560px){#app:has(>nav) .shf,#app:has(>nav):has(>.mini) .shf{bottom:24px;right:28px}#app:has(>nav):has(>.mini) .shf{bottom:84px}.mini{position:absolute;left:220px;right:0;bottom:0}.cin{left:220px}#app:not(:has(>nav)) .cin,#app:not(:has(>nav)) .mini{left:0}#app[data-p=shi] main,#app[data-p=sum] main,#app[data-p=voice] main,#app[data-p=listen] main{display:block}#app[data-p=shi] .chat,#app[data-p=sum] main>*,#app[data-p=voice] main>*,#app[data-p=listen] main>*{max-width:760px;margin-inline:auto}.plz{margin-inline:auto;width:min(620px,96%);border-radius:26px}}
+.kc{margin:10px 0 16px;font-size:15px;color:var(--s)}.kc summary{padding:8px 0}.em_{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block;margin-right:8px}
 
 /* iPhone: alttaki çizgi düğmelerin üstüne gelmesin */
 #app>nav{padding-bottom:max(6px,env(safe-area-inset-bottom))}.cin{padding-bottom:max(14px,env(safe-area-inset-bottom))}#rd{padding-bottom:env(safe-area-inset-bottom)}#pop>div,#shp>div{padding-bottom:max(18px,env(safe-area-inset-bottom))}header{padding-left:max(16px,env(safe-area-inset-left))}
