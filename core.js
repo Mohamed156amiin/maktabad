@@ -5,7 +5,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const ic=(n,s=24)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24">${IC[n]}</svg>`;
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-const VER='1.4',BASE=new URL('.',location.href).href;
+const VER='1.5',BASE=new URL('.',location.href).href;
 /* ---------- telefon köprüsü ---------- */
 const NV=window.Native;
 const nat=(f,...a)=>{try{return NV[f](...a)}catch(e){logErr('nat.'+f+': '+e.message);return null}};
